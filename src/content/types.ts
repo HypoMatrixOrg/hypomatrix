@@ -110,6 +110,8 @@ export type Client = {
   ratio?: number;
   /** Share of that box covered by ink (0–1): bold logos are drawn a little smaller. */
   density?: number;
+  /** Optical correction when a logo still reads small or large, e.g. 1.3. */
+  scale?: number;
 };
 
 export type Faq = { question: string; answer: string };

@@ -11,8 +11,8 @@ type Props = { title?: string };
  * for a heavier or lighter weight.
  */
 const HEIGHT = { sm: 21, lg: 27 };
-const ICON = { sm: "size-6", lg: "size-7" };
-const NAME = { sm: "text-[15px]", lg: "text-[17px]" };
+const ICON = { sm: "size-7", lg: "size-9" };
+const NAME = { sm: "text-[18px]", lg: "text-[23px]" };
 
 /** One client logo in white; an icon-only logo gets the name beside it. */
 export const ClientMark = ({
@@ -58,6 +58,7 @@ export const ClientMark = ({
   const ratio = client.ratio ?? 6;
   const height = Math.round(
     HEIGHT[size] *
+      (client.scale ?? 1) *
       (6 / ratio) ** 0.3 *
       Math.min(1.15, (0.35 / (client.density ?? 0.35)) ** 0.5)
   );
