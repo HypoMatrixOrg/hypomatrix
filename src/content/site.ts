@@ -29,7 +29,7 @@ export const site = {
   socials: [
     { icon: "linkedin", href: "https://www.linkedin.com/company/hypomatrix" },
     { icon: "x", href: "https://www.x.com/HypoMatrix_" },
-    { icon: "facebook", href: "https://www.facebook.com/hypomatrix" },
+    { icon: "facebook", href: "https://www.facebook.com/hypomatrixofficial" },
     { icon: "instagram", href: "https://www.instagram.com/hypomatrix_ltd" },
     {
       icon: "youtube",
