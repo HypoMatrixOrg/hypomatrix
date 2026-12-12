@@ -54,7 +54,7 @@ export const testimonials: Testimonial[] = [
 /** Company logos in the "trusted by" grid. */
 export const clients: Client[] = [
   { name: "Cofounderslab", logo: "/images/clients/cofounderslab-logo.png", ratio: 6.74, density: 0.24 },
-  { name: "Rivelio", logo: "/images/clients/rivelio.svg", ratio: 2.73, density: 0.21 },
+  { name: "Rivelio", logo: "/images/clients/rivelio.svg", ratio: 2.73, density: 0.21, scale: 1.3 },
   { name: "ZeeWork", logo: "/images/clients/zeework-logo.png", ratio: 5.72, density: 0.47 },
   { name: "Racklify", logo: "/images/clients/racklify-logo.png", ratio: 6.26, density: 0.42 },
   { name: "Advisor Network", logo: "/images/clients/advisor-network-logo.png", ratio: 7.73, density: 0.33 },
@@ -63,4 +63,6 @@ export const clients: Client[] = [
   { name: "MirrorCut", logo: "/images/clients/mirrorcut.png", icon: "invert" },
   { name: "FounderUplift", logo: "/images/clients/founderuplift.svg", icon: "silhouette" },
   { name: "U-Center", logo: "/images/clients/ucenter.png", icon: "invert" },
+  { name: "Sportinerd", logo: "/images/clients/sportinerd-logo.png", ratio: 4.51, density: 0.23 },
+  { name: "Upfounder", logo: "/images/clients/upfounder.png", icon: "silhouette" },
 ];
