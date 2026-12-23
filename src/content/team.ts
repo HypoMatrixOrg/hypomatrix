@@ -5,11 +5,11 @@ export const team: Member[] = [
   {
     slug: "sagar-dey",
     name: "Sagar Dey",
-    role: "Principal · Former CEO",
+    role: "Founder",
     department: "leadership",
     image: "/images/team/sagar-dey-v3.jpg",
     about:
-      "Sagar Dey is the Principal of HypoMatrix and its former CEO. HypoMatrix specializes in website development, web applications, and AI-integrated solutions. With a strong background in full-stack development and business strategy, he is dedicated to delivering innovative, scalable, and high-performance digital solutions that help businesses grow in the ever-evolving tech landscape.",
+      "Sagar Dey is the founder of HypoMatrix. HypoMatrix specializes in website development, web applications, and AI-integrated solutions. With a strong background in full-stack development and business strategy, he is dedicated to delivering innovative, scalable, and high-performance digital solutions that help businesses grow in the ever-evolving tech landscape.",
     expertise: [
       "Business strategy",
       "Full-stack development",
