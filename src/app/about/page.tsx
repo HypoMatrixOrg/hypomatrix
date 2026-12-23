@@ -74,7 +74,7 @@ const AboutPage = () => (
         <Reveal className="relative aspect-square overflow-hidden rounded-2xl border bg-muted">
           <Image
             src="/images/team/sagar-dey-v3.jpg"
-            alt="Sagar Dey, Principal of HypoMatrix"
+            alt="Sagar Dey, Founder of HypoMatrix"
             fill
             sizes="(min-width: 1024px) 520px, 100vw"
             className="object-cover"
