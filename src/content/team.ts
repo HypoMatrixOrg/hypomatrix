@@ -19,10 +19,10 @@ export const team: Member[] = [
     socials: [
       { icon: "github", href: "https://github.com/codeftshaunak" },
       { icon: "linkedin", href: "https://www.linkedin.com/in/deysagar/" },
-      { icon: "facebook", href: "https://www.facebook.com/codeftshaunak/" },
-      { icon: "x", href: "https://x.com/shaunakkdas" },
-      { icon: "instagram", href: "https://www.instagram.com/shaunakkdass/" },
-      { icon: "youtube", href: "https://www.youtube.com/@shaunakkd" },
+      { icon: "facebook", href: "https://www.facebook.com/sagardeyofficials/" },
+      { icon: "x", href: "https://x.com/sagardeyofc" },
+      { icon: "instagram", href: "https://www.instagram.com/sagardeyofficial" },
+      { icon: "youtube", href: "https://www.youtube.com/@deysagarofficial" },
     ],
   },
   {
